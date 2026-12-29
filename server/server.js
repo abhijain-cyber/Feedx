@@ -31,6 +31,7 @@ const corsOptions = {
     "http://localhost:5173",
     "http://localhost:5174",
     "https://feedxmarkii.netlify.app",
+    "https://feedxforemp.netlify.app",
      "https://feedx-frontend.vercel.app",
   ], // Tumhare frontend origins
   credentials: true, // Cookies aur auth headers allow karne ke liye
